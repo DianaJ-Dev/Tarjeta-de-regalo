@@ -1,0 +1,4 @@
+Pon aquí tus videos (.mp4 con códec H.264), idealmente verticales y cortos (< 20 MB):
+  video-1.mp4, video-2.mp4
+Los videos de iPhone (.mov / HEVC) conviértelos a .mp4 H.264 para que funcionen en Android.
+Si usas otros nombres, cámbialos en src/data/contenido.js
